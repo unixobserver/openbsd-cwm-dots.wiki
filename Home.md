@@ -54,3 +54,7 @@ Welcome to the openbsd-cwm-dots wiki!
 - **mod4 + F6           :** ffmpeg sreen + audio recording
 - **mod4 + shift + F6   :** kill ffmpeg
 - **mod4 + w            :** launch Chromium web browser (install ublock-origin, dark-reader plugins and complete black chrome theme)
+
+## Additional information
+
+In the ~/.cwmrc file you will find information for the keyboard shortcuts related to moving windows as well as for all script and installed applications.

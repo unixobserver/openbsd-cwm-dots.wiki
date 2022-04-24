@@ -1,6 +1,6 @@
 Welcome to the openbsd-cwm-dots wiki!
 
-![openbsd](OpenBSD.png)
+
 
 ## Instructions
 
@@ -12,7 +12,7 @@ Welcome to the openbsd-cwm-dots wiki!
 6. Run in terminal  `cd ~/.local/suckless/st-flexipatch` and run `doas make clean install`.
 7. Run in terminal `chmod +x ~/.local/bin/*` and `xdg-user-dirs-update`. Put your songs in the Music folder and run `mpc update`  and` mkdir ~/Videos/movie`s and put inside your movies.
 8. Unzip `.themes.zip` and `.icons.zip` in to your home folder. `rm -rf .themes.zip .icons.zip`
-9. Study the files in the etc folder from openbsd-cwm-dots. Customize your own based on these. Be careful not to copy them to your own folder especially the fstab which corresponds to my ssd disk
+9. Study the files in the etc folder from openbsd-cwm-dots. Customize your own based on these. Be **careful** not to copy them to your own folder especially the fstab which corresponds to my ssd disk
 10. Enjoy!!
 
 ## Basic Shortcuts

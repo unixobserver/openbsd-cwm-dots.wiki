@@ -2,9 +2,9 @@ Welcome to the openbsd-cwm-dots wiki!
 
 
 
-### Instructions
+# Instructions
 
-Installation steps
+## Installation steps
 
 1. You will need a OpenBSD installation.
 

@@ -57,4 +57,8 @@ Welcome to the openbsd-cwm-dots wiki!
 
 ## Additional information
 
-In the ~/.cwmrc file you will find information for the keyboard shortcuts related to moving windows as well as for all script and installed applications.
+- In the ~/.cwmrc file you will find information for the keyboard shortcuts related to moving windows as well as for all script and installed applications.
+
+- Inside in your `~/.local/bin` folder you will find many scripts and binaries (picom, st, shuf, lsblk etc) which facilitate the operation of the cwm environment.
+
+![OpenBSD](https://github.com/unixobserver/openbsd-cwm-dots/blob/main/OpenBSD.png)
